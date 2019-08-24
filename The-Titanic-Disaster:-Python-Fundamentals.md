@@ -1,3 +1,6 @@
+![Circa 1912, when icebergs still existed...](https://i.pinimg.com/originals/ec/73/43/ec734331620244dcfdcba11c7c3d019f.jpg)
+Back in 1912, when icebergs still existed...
+
 **References**
 
 There were two resources leveraged for this topic:
