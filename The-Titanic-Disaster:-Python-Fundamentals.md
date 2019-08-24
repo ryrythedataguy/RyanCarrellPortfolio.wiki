@@ -17,10 +17,10 @@ There were two resources leveraged for this topic:
 ***
 
 1. [Case Study Overview: The Unsinkable Becomes Unthinkable](#case-study-overview-the-unsinkable-becomes-unthinkable)
-2.
-2. [Deconstructing Python](#deconstructing-python)
-3. Variables & Objects
-4. Conclusion: Putting It All Together
+2. [Case Study Objectives](#case-study-objectives)
+3. [Deconstructing Python](#deconstructing-python)
+4. Variables & Objects
+5. Conclusion: Putting It All Together
 
 ***
 
@@ -46,7 +46,7 @@ _In this challenge, we ask you to complete the analysis of what sorts of people 
 ***
 
 
-## Case Study Objectives: The Unsinkable Becomes Unthinkable
+## Case Study Objectives
 
 ***
 
