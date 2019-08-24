@@ -7,3 +7,6 @@ There were two resources leveraged for this topic:
 **Introduction**
 
 **Contents**
+
+1. Python: An Overview
+2. Variables & Objects
