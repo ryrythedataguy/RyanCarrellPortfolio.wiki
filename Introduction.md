@@ -9,7 +9,7 @@ A little bit about me:
 The following learning path is:
 
 * Programming Language Essentials for Data Exploration & Analysis
-* * Python Fundamentals
+* * [Python Fundamentals](https://github.com/ryrythedataguy/RyanCarrellPortfolio/wiki/Python-Fundamentals)
 * * SQL Fundamentals
 * * R Fundamentals
 * Comprehensive Calculus
