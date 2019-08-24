@@ -1,27 +1,15 @@
-# Portfolio Introduction
-### [Quick start](Quick-start)	 
-
+### Introduction
  [Examples](Examples)	
 
- [Glossary of Terms](Glossary of Terms)	
+### Portfolio
+  [Linked In Page](https://www.linkedin.com/in/ryan-carrell-11409755/)
 
-# Test Design	
- [Interfaces](Interfaces)	
+### Curriculum
+ [Interfaces](Interfaces)		
 
- [XML specification](XML-specification)	
-
- [Test_create tool](Test_create-tool)	
-
-# Running a test	
+### Supplemental Case Studies	
  [Local test](Local-test)	
 
- [Remote test](Remote-test)	
-
- [Pooling tests](Pooling-tests)	
-
- [Sample rate](Sample-rate)	
-
-# Other	
+### Additional Resources	
  [Analysis and diagnostics](Analysis-and-diagnostics)	
 
- [Troubleshooting](Troubleshooting)
