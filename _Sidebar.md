@@ -3,7 +3,7 @@
 
  [Examples](Examples)	
 
- [Features](Features)	
+ [Glossay of Terms](Glossary of Terms)	
 
 # Test Design	
  [Interfaces](Interfaces)	
