@@ -10,6 +10,6 @@ Business Intelligence
 
 SQL
 
-Python
+Python: An interpreted (rather than compiled) programming language.
 
 R
