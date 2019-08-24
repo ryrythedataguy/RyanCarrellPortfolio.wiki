@@ -17,5 +17,9 @@ The following learning path is:
 * * Integral Calculus
 * * Multivariable Calculus
 * * Differential Calculus
-
+* Data Science Tools 101
+* * Jupyter Notebooks
+* * Spotfire
+* * GIT
+* * Rest APIs
 
