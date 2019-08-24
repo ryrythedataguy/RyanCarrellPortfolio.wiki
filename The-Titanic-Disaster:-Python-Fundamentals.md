@@ -9,6 +9,7 @@ Despite a rather unconventional palate (my parents regularly explained away my C
 There were two resources leveraged for this topic:
 1. [A Whirlwind Tour of Python](https://nbviewer.jupyter.org/github/jakevdp/WhirlwindTourOfPython/blob/master/Index.ipynb)
 2. [The Python Data Science Handbook](https://jakevdp.github.io/PythonDataScienceHandbook/)
+**Note:** In each section of this curriculum, I recommend beginning with reviewing the supplemental resources. Once you feel that you have a good grasp on the basic concepts, the Case Study will highlight how these concepts fit into the context of a real-world data science problem.
 
 **Contents**
 
