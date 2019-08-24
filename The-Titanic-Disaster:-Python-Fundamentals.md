@@ -16,5 +16,7 @@ There were two resources leveraged for this topic:
 
 **Contents**
 
-1. Python: An Overview
-2. Variables & Objects
+1. Case Study Overview:
+2. Deconstructing Python
+3. Variables & Objects
+4. Conclusion: Putting It All Together
