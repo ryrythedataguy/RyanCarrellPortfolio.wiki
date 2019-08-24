@@ -12,12 +12,17 @@ There were two resources leveraged for this topic:
 
 **Note:** In each section of this curriculum, I recommend beginning with a review of the supplemental resources. These will provide a much more in-depth explanation of the fundamentals at hand. Once you feel that you have a good grasp on technical concepts, the Case Study will highlight the relevance of this specific topic within the context of a real-world data science problem.
 
-**Contents**
+## Contents
+
+***
 
 1. [Case Study Overview: The Unsinkable Becomes Unthinkable](#case-study-overview-the-unsinkable-becomes-unthinkable)
+2.
 2. [Deconstructing Python](#deconstructing-python)
 3. Variables & Objects
 4. Conclusion: Putting It All Together
+
+***
 
 ## Case Study Overview: The Unsinkable Becomes Unthinkable
 
@@ -28,6 +33,29 @@ There were two resources leveraged for this topic:
 **_Once upon a time in 1912, when icebergs still existed..._**
 
 Say **_Titanic_** and the word instantly triggers nostalgic recollection. Whether it's the schmaltzy door scene in [the 1997 blockbuster](https://en.wikipedia.org/wiki/Titanic_(1997_film)), sliding down a [mock-up balloon ride](https://www.youtube.com/watch?v=u0TrDGKl4pY) in an era where [September 11th irony is still frowned upon](https://www.washingtonpost.com/news/morning-mix/wp/2016/09/08/the-tacky-practice-of-using-911-to-market-consumer-goods-backfires-yet-again/), or simply a keen interest in proving that the  [iceberg theory no longer prevails](https://www.nytimes.com/2017/01/03/world/europe/titanic-coal-fire-iceberg.html) in the aftermath of #FakeNews, the legend of the tragic Titanic sinking remains one of the most closely followed historical events in the 21st Century.
+
+The Titanic has its spot in the Data Science world, too. In fact, it's the classic intro machine learning problem in the canon of Kaggle competitions _(more info about Kaggle can be found here)_. Though the majority of this case study touches upon topics not yet suitable to discuss here, it is a nice intro into the endless applications of data science. 
+
+**Problem Statement**
+
+_One of the reasons that the shipwreck led to such loss of life was that there were not enough lifeboats for the passengers and crew. Although there was some element of luck involved in surviving the sinking, some groups of people were more likely to survive than others, such as women, children, and the upper-class._
+
+_In this challenge, we ask you to complete the analysis of what sorts of people were likely to survive. In particular, we ask you to apply the tools of machine learning to predict which passengers survived the tragedy._
+
+
+***
+
+
+## Case Study Objectives: The Unsinkable Becomes Unthinkable
+
+***
+
+I have written an end-to-end Python solution for this Kaggle competition here. However, this case study does **not** cover details pertaining to the actual Kaggle challenge / solution. Instead, it provides an in-depth review of the Python code used to code the solution: **how** it has been coded, **why** this code approach has been taken, and **what** the code is doing. 
+
+**Details regarding variable selection, solution approach, etc. will be discussed in later sections.**
+
+Expected Outcome:
+* Knowledge of Python fundamentals
 
 ***
 
