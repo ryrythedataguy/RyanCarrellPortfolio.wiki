@@ -1,10 +1,3 @@
-# Welcome to the RyanCarrellPortfolio wiki!
-
-This GIT Repository is intended to be a hybrid personal blog and professional portfolio. It contains coding examples and case study deep-dives pertaining to topics and datasets relevant to my current life. 
-
-A little bit about me: 
-* I am a 26 year old consultant working at ZS Associates in the Biotech sector
-* My alma matar is the University of Michigan
 
 The following learning path is to be completed **in sequential order**:
 
