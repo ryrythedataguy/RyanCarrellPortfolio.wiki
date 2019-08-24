@@ -2,17 +2,17 @@
 
 Back in 1912, when icebergs still existed...
 
-**References**
-
-There were two resources leveraged for this topic:
-1. [A Whirlwind Tour of Python](https://nbviewer.jupyter.org/github/jakevdp/WhirlwindTourOfPython/blob/master/Index.ipynb)
-2. [The Python Data Science Handbook](https://jakevdp.github.io/PythonDataScienceHandbook/)
-
 **Introduction**
 
 As a curious 6-year-old, I was nothing short of obsessed with the Titanic disaster. Sure, it was awfully coincidental that this newfound interest aligned with the 1997 movie release, but it was just the latest checked box in a series of inquisitive tastes. 
 
 Despite a rather unconventional palate (my parents regularly explained away my Cher playlist requests to Scoutmasters, Teachers, etc. while desperately trying to conceal beet-red faces from their naive fourth-grade son -- more on that later...), I have always been an academic at heart.
+
+**References**
+
+There were two resources leveraged for this topic:
+1. [A Whirlwind Tour of Python](https://nbviewer.jupyter.org/github/jakevdp/WhirlwindTourOfPython/blob/master/Index.ipynb)
+2. [The Python Data Science Handbook](https://jakevdp.github.io/PythonDataScienceHandbook/)
 
 **Contents**
 
