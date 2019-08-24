@@ -6,7 +6,7 @@ A little bit about me:
 * I am a 26 year old consultant working at ZS Associates in the Biotech sector
 * My alma matar is the University of Michigan
 
-The following learning path is:
+The following learning path is to be completed **in sequential order**:
 
 * Programming Language Essentials for Data Exploration & Analysis
 * * [Python Fundamentals](https://github.com/ryrythedataguy/RyanCarrellPortfolio/wiki/Python-Fundamentals)
