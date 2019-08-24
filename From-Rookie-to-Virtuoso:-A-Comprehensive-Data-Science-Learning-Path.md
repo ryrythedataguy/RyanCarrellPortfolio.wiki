@@ -1,10 +1,18 @@
 
 The following learning path is to be completed **in sequential order**:
 
-* Programming Language Essentials for Data Exploration & Analysis
+### Programming Language Essentials for Data Exploration & Analysis
+
+***
+**Python:** The most popular high-level language used in AI & Machine Learning applications today.
   * [Python Fundamentals](https://github.com/ryrythedataguy/RyanCarrellPortfolio/wiki/Python-Fundamentals)
+
+**SQL**
   * SQL Fundamentals
+
+**R**
   * R Fundamentals
+
 * Comprehensive Calculus
   * Differential Calculus
   * Integral Calculus
