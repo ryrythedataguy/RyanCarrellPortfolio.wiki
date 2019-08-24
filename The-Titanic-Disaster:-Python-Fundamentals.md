@@ -2,11 +2,13 @@
 
 ***
 
-1. [Case Study Overview: The Unsinkable Becomes Unthinkable](#case-study-overview-the-unsinkable-becomes-unthinkable)
-2. [Case Study Objectives](#case-study-objectives)
-3. [Deconstructing Python](#deconstructing-python)
-4. Variables & Objects
-5. Conclusion: Putting It All Together
+1. [Introduction](#introduction)
+2. [References](#references)
+3. [Case Study Overview: The Unsinkable Becomes Unthinkable](#case-study-overview-the-unsinkable-becomes-unthinkable)
+4. [Case Study Objectives](#case-study-objectives)
+5. [Deconstructing Python](#deconstructing-python)
+6. Variables & Objects
+7. Conclusion: Putting It All Together
 
 ***
 
