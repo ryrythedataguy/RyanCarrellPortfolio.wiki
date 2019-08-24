@@ -21,5 +21,9 @@ The following learning path is:
 * * Jupyter Notebooks
 * * Spotfire
 * * GIT
+* * * [The GIT Parable](https://tom.preston-werner.com/2009/05/19/the-git-parable.html)
 * * Rest APIs
+* * Libraries & Packages
+* * * Pandas
+* * *
 
