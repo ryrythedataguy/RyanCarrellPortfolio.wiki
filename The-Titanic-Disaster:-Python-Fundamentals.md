@@ -16,7 +16,7 @@ There were two resources leveraged for this topic:
 
 **Contents**
 
-1. Case Study Overview:
+1. Case Study Overview: The Unsinkable Becomes Unthinkable
 2. Deconstructing Python
 3. Variables & Objects
 4. Conclusion: Putting It All Together
