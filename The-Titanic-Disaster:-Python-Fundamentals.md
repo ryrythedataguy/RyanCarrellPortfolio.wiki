@@ -27,6 +27,8 @@ There were two resources leveraged for this topic:
 
 Back in 1912, when icebergs still existed...
 
+Say **_Titanic_** and the word instantly triggers nostalgic recollection. Whether it's the schmaltzy door scene in [the 1997 blockbuster](https://en.wikipedia.org/wiki/Titanic_(1997_film)), sliding down a [mock-up balloon ride](https://www.youtube.com/watch?v=u0TrDGKl4pY) in an era where [September 11th irony is still frowned upon](https://www.washingtonpost.com/news/morning-mix/wp/2016/09/08/the-tacky-practice-of-using-911-to-market-consumer-goods-backfires-yet-again/), or simply a keen interest in proving that the  [iceberg theory no longer prevails](https://www.nytimes.com/2017/01/03/world/europe/titanic-coal-fire-iceberg.html) in the aftermath of #FakeNews, the legend of the tragic Titanic sinking remains one of the most closely followed historical events in the 21st Century.
+
 ***
 
 ## Deconstructing Python
