@@ -6,23 +6,27 @@ The following learning path is to be completed **in sequential order**:
 
 ***
 **Python:** The most popular high-level language used in AI & Machine Learning applications today.
-  * [Python Fundamentals](https://github.com/ryrythedataguy/RyanCarrellPortfolio/wiki/Python-Fundamentals)
+* [Python Fundamentals](https://github.com/ryrythedataguy/RyanCarrellPortfolio/wiki/Python-Fundamentals)
 
 **SQL**
-  * SQL Fundamentals
+* SQL Fundamentals
 
 **R**
-  * R Fundamentals
+* R Fundamentals
 
 ### Comprehensive Calculus
 Because you don't remember jack sh*t from your Undergrad 8 AM North Campus lecture...
 
 ***
 
-**Differential Calculus**
-**Integral Calculus**
-**Multivariable Calculus**
-**Differential Calculus**
+**Differential Calculus / Calc I**
+* [Khan Academy: Calc I](https://www.khanacademy.org/math/calculus-1)
+
+**Integral Calculus / Calc II**
+
+**Multivariable Calculus / Calc III**
+
+**Differential Calculus / Calc IV**
 
 * Data Science Tools 101
   * Jupyter Notebooks
