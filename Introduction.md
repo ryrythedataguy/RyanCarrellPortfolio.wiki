@@ -10,20 +10,23 @@ The following learning path is to be completed **in sequential order**:
 
 * Programming Language Essentials for Data Exploration & Analysis
   * [Python Fundamentals](https://github.com/ryrythedataguy/RyanCarrellPortfolio/wiki/Python-Fundamentals)
-* * SQL Fundamentals
-* * R Fundamentals
+  * SQL Fundamentals
+  * R Fundamentals
 * Comprehensive Calculus
-* * Differential Calculus
-* * Integral Calculus
-* * Multivariable Calculus
-* * Differential Calculus
+  * Differential Calculus
+  * Integral Calculus
+  * Multivariable Calculus
+  * Differential Calculus
 * Data Science Tools 101
-* * Jupyter Notebooks
-* * Spotfire
-* * GIT
-* * * [The GIT Parable](https://tom.preston-werner.com/2009/05/19/the-git-parable.html)
-* * Rest APIs
-* * Libraries & Packages
-* * * Pandas
-* * *
+  * Jupyter Notebooks
+  * Spotfire
+  * GIT
+    * [The GIT Parable](https://tom.preston-werner.com/2009/05/19/the-git-parable.html)
+  * Rest APIs
+  * Libraries & Packages
+    * NumPy
+    * SciPy
+    * Pandas
+    * Matplotlib
+    * Scikit-learn
 
