@@ -1,7 +1,3 @@
-![Circa 1912, when icebergs still existed...](https://i.pinimg.com/originals/ec/73/43/ec734331620244dcfdcba11c7c3d019f.jpg)
-
-Back in 1912, when icebergs still existed...
-
 **Introduction**
 
 As a curious 6-year-old, I was nothing short of obsessed with the Titanic disaster. Sure, it was awfully coincidental that this newfound interest aligned with the 1997 movie release, but it was just the latest checked box in a series of inquisitive tastes. 
@@ -16,7 +12,22 @@ There were two resources leveraged for this topic:
 
 **Contents**
 
-1. Case Study Overview: The Unsinkable Becomes Unthinkable
-2. Deconstructing Python
+1. [Case Study Overview: The Unsinkable Becomes Unthinkable](#case-study-overview-the-unsinkable-becomes-unthinkable)
+2. [Deconstructing Python](#deconstructing-python)
 3. Variables & Objects
 4. Conclusion: Putting It All Together
+
+## Case Study Overview: The Unsinkable Becomes Unthinkable
+
+***
+
+![Circa 1912, when icebergs still existed...](https://i.pinimg.com/originals/ec/73/43/ec734331620244dcfdcba11c7c3d019f.jpg)
+
+Back in 1912, when icebergs still existed...
+
+***
+
+## Deconstructing Python
+
+***
+
