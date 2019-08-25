@@ -1,5 +1,10 @@
-This is a list of all completed Kaggle competitions:
+This is a list of all completed Kaggle competitions.
 
-**Titanic: Machine Learning From Disaster**
+
+***
+
+**1. Titanic: Machine Learning From Disaster**
+
+_A deep dive into beginner machine learning fundamentals (pun intended)_
 
 [Kaggle Competition Spec & Resources](https://www.kaggle.com/c/titanic/data)
