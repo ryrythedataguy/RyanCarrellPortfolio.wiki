@@ -112,3 +112,23 @@ In the following snippet of code, you can see these basic principles highlighted
   * **Attribute:**
 
   * **Method:** 
+
+**Binary Operations:**
+
+* Addition
+
+* Subtraction
+
+* Multiplication
+
+* True Division
+
+* Floor Division
+
+* Modulus 
+
+* Exponentiation
+
+* Negation
+
+* Unary Plus
