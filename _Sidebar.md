@@ -1,14 +1,15 @@
 ### Introduction
- [Examples](Examples)	
+ [Introduction](https://github.com/ryrythedataguy/RyanCarrellPortfolio/wiki/Intro:-Who-Is-RyRyTheDataGuy%3F)
+ [Glossary of Terms](https://github.com/ryrythedataguy/RyanCarrellPortfolio/wiki/Glossary-of-Terms)
 
 ### Portfolio
-  [Linked In Page](https://www.linkedin.com/in/ryan-carrell-11409755/)
+  [LinkedIn Profile](https://www.linkedin.com/in/ryan-carrell-11409755/)
 
 ### Curriculum
- [Interfaces](Interfaces)		
+ [From Rookie to Virtuoso: A Comprehensive Data Science Learning Path](https://github.com/ryrythedataguy/RyanCarrellPortfolio/wiki/From-Rookie-to-Virtuoso:-A-Comprehensive-Data-Science-Learning-Path)		
 
-### Supplemental Case Studies	
- [Local test](Local-test)	
+### Case Studies	
+ [Titanic](Local-test)	
 
 ### Additional Resources	
  [Analysis and diagnostics](Analysis-and-diagnostics)	
