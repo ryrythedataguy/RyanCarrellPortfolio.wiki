@@ -19,3 +19,5 @@ Case Study Topics:
 * Health & Nutrition
 
 * Behavioral Economics
+
+* My 3-Month Stint As A Juror For A Murder Trial
