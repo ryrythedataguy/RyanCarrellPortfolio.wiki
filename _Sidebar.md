@@ -14,8 +14,4 @@
  [From Rookie to Virtuoso: A Comprehensive Data Science Learning Path](https://github.com/ryrythedataguy/RyanCarrellPortfolio/wiki/From-Rookie-to-Virtuoso:-A-Comprehensive-Data-Science-Learning-Path)		
 
 ### White Papers
- [Problem Formulation and Fairness] 
-
-### Additional Resources	
- [Analysis and diagnostics](Analysis-and-diagnostics)	
-
+ [Problem Formulation and Fairness](https://github.com/ryrythedataguy/RyanCarrellPortfolio/wiki/Problem-Formulation-and-Fairness)
