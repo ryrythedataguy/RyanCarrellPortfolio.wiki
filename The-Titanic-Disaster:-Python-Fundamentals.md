@@ -60,7 +60,7 @@ _In this challenge, we ask you to complete the analysis of what sorts of people 
 
 ***
 
-I have written an end-to-end Python solution for this Kaggle competition here. However, this case study does **not** cover details pertaining to the actual Kaggle challenge / solution. Instead, it provides an in-depth review of the Python code used to code the solution: **how** it has been coded, **what** the code is doing and **why** this design approach has been taken.
+I have written an end-to-end Python solution for this Kaggle competition [here](https://github.com/ryrythedataguy/RyanCarrellPortfolio/wiki/Titanic:-Machine-Learning-from-Disaster-(Ryan's-Deep-Dive-Analysis)). However, this case study does **not** cover details pertaining to the actual Kaggle challenge / solution. Instead, it provides an in-depth review of the Python code used to code the solution: **how** it has been coded, **what** the code is doing and **why** this design approach has been taken.
 
 **Details regarding variable selection, solution approach, etc. will be discussed in later sections.**
 
