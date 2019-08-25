@@ -7,7 +7,8 @@ The following learning path is to be completed **in sequential order**:
 
 ***
 **Python:** The most popular high-level language used in AI & Machine Learning applications today.
-* [Python Fundamentals](https://github.com/ryrythedataguy/RyanCarrellPortfolio/wiki/Python-Fundamentals)
+
+1. [The Titanic Disaster: Python Fundamentals](https://github.com/ryrythedataguy/RyanCarrellPortfolio/wiki/The-Titanic-Disaster:-Python-Fundamentals)
 
 **SQL**
 * SQL Fundamentals
