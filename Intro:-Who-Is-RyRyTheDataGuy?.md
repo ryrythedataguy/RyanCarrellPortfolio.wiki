@@ -12,12 +12,8 @@ Though I work long days, I am an avid reader and explorer.
 
 Case Study Topics:
 
-* Pop Music
+* The Sinking of the Titanic (Python Code Syntax & Semantics)
 
-* Photography
+* Crafting a Classic Pop Album (Multilinear Regression Modelling)
 
-* Health & Nutrition
-
-* Behavioral Economics
-
-* My 3-Month Stint As A Juror For A Murder Trial
+* My 3-Month Stint As A Juror For A Murder Trial (Bayesian Inference)
