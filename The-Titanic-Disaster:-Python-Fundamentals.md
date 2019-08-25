@@ -31,7 +31,8 @@ There were three resources leveraged for this topic:
 2. [The Python Data Science Handbook](https://jakevdp.github.io/PythonDataScienceHandbook/)
 3. [Python Style Guide & Best Practices](https://www.python.org/dev/peps/pep-0008/)
 
-**Note:** In each section of this curriculum, I recommend beginning with a review of the supplemental resources. These will provide a much more in-depth explanation of the fundamentals at hand. Once you feel that you have a good grasp on technical concepts, the Case Study will highlight the relevance of this specific topic within the context of a real-world data science problem.
+**Note:** This is not a Case Study for the programming novice. If you are brand new to programming, I recommend you begin with one additional pre-requisite:
+1. [Python Principles](https://pythonprinciples.com/)
 
 ***
 
