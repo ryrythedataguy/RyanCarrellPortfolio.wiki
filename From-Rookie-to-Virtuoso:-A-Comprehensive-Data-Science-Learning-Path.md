@@ -1,8 +1,9 @@
 
 The following learning path is to be completed **in sequential order**:
 
-### Programming Language Essentials for Data Exploration & Analysis
+***
 
+### Programming Language Essentials for Data Exploration & Analysis
 
 ***
 **Python:** The most popular high-level language used in AI & Machine Learning applications today.
@@ -13,6 +14,8 @@ The following learning path is to be completed **in sequential order**:
 
 **R**
 * R Fundamentals
+
+***
 
 ### Comprehensive Calculus
 Because you don't remember jack sh*t from your Undergrad 8 AM North Campus lecture...
@@ -28,16 +31,25 @@ Because you don't remember jack sh*t from your Undergrad 8 AM North Campus lectu
 
 **Differential Calculus / Calc IV**
 
-* Data Science Tools 101
-  * Jupyter Notebooks
-  * Spotfire
-  * GIT
-    * [The GIT Parable](https://tom.preston-werner.com/2009/05/19/the-git-parable.html)
-  * Rest APIs
-  * Libraries & Packages
-    * NumPy
-    * SciPy
-    * Pandas
-    * Matplotlib
-    * Scikit-learn
+***
+
+### Data Science Tools 101
+
+***
+
+**Jupyter Notebooks**
+
+**Spotfire**
+
+**GIT**
+* [The GIT Parable](https://tom.preston-werner.com/2009/05/19/the-git-parable.html)
+
+**Rest APIs**
+
+**Libraries & Packages**
+* NumPy
+* SciPy
+* Pandas
+* Matplotlib
+* Scikit-learn
 
