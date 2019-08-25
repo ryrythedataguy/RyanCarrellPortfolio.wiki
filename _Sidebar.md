@@ -1,5 +1,6 @@
 ### Introduction
  [Introduction](https://github.com/ryrythedataguy/RyanCarrellPortfolio/wiki/Intro:-Who-Is-RyRyTheDataGuy%3F)
+ 
  [Glossary of Terms](https://github.com/ryrythedataguy/RyanCarrellPortfolio/wiki/Glossary-of-Terms)
 
 ### Portfolio
