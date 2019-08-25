@@ -1,5 +1,5 @@
 
-This GIT Repository is intended to be a hybrid personal blog and professional portfolio. It contains coding examples and extensive discussion pertaining to datasets relevant to my everyday happenings.
+This GIT Repo is intended to be a hybrid personal blog and professional portfolio. It contains coding examples and extensive discussion pertaining to datasets relevant to my everyday happenings.
 
 ## About Me
 
