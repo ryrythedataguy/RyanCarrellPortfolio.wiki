@@ -60,7 +60,7 @@ _In this challenge, we ask you to complete the analysis of what sorts of people 
 
 ***
 
-I have written an end-to-end Python solution for this Kaggle competition here. However, this case study does **not** cover details pertaining to the actual Kaggle challenge / solution. Instead, it provides an in-depth review of the Python code used to code the solution: **how** it has been coded, **what** the code is doing, and **why** this design approach has been taken.
+I have written an end-to-end Python solution for this Kaggle competition here. However, this case study does **not** cover details pertaining to the actual Kaggle challenge / solution. Instead, it provides an in-depth review of the Python code used to code the solution: **how** it has been coded, **what** the code is doing and **why** this design approach has been taken.
 
 **Details regarding variable selection, solution approach, etc. will be discussed in later sections.**
 
@@ -73,3 +73,16 @@ Expected Outcome:
 
 ***
 
+Python is a high-level general-purpose programming language widely used across the Data Science domain.
+
+**Syntax**
+
+* Comments are indicated with a # sign
+
+* The end of the line does not require punctuation (e.g. ';' in C++)
+
+* Multiple statements can be separated on a single line via a semicolon
+
+* Indentation preceded by a colon indicates a code block, unlike other object-orientated programming languages (e.g. whitespace does not impact C++ code, but brackets indicate code blocks)
+
+* Paranthese are used to group statements (e.g. 7 + 8) and / or to contain the arguments provided to a function call (still required if no argument necessary)
