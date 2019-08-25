@@ -1,6 +1,8 @@
 
 In a world that suffers from a great shortage of Data Scientists, it seems almost impossible to find an end-to-end recommended curriculum for learning the fundamentals. Due to great frustration, I have compiled my own learning path for the analytics aficionado. This learning path covers every aspect of Data Science -- From programming basics & traditional mathematics to machine learning & advanced data visualization. 
 
+This isn't your typical list of data science coursework. I have avoided writing yet another technical toolkit that leaves the learner bewildered as to how to apply concepts in his / her everyday professional life. Rather, I have structured this in a "Case Study" format, in which I pick a personal interest to deep-dive against a particular data science topic (e.g. using Bayesian Inference recently as a Juror on a murder trial to determine my personal _beyond reasonable doubt_ threshold for evidence against a Defendant).
+
 To benefit best from this guide, the learning path is to be completed **in sequential order**.
 
 ***
