@@ -93,6 +93,16 @@ Python is a high-level general-purpose programming language widely used across t
 
 In the following snippet of code, you can see these basic principles highlighted.
 
+`
+#Import required libraries for case study
+import pandas as pd
+import numpy as np
+
+#Load testing & training datasets
+train_data = pd.read_csv('.../input/train.csv')
+test_data = pd.read_csv('.../input/test.csv')
+
+`
 ***
 
 ### Variables & Objects
