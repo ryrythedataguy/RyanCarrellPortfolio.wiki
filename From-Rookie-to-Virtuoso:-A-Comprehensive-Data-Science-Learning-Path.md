@@ -38,6 +38,12 @@ Because you don't remember jack sh*t from your Undergrad 8 AM North Campus lectu
 
 ***
 
+### Statistics & Probability
+
+***
+
+***
+
 ### Data Science Tools 101
 
 ***
