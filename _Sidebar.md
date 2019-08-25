@@ -4,13 +4,12 @@
  [Glossary of Terms](https://github.com/ryrythedataguy/RyanCarrellPortfolio/wiki/Glossary-of-Terms)
 
 ### Portfolio
+  [Case Studies]
+  [Kaggle Competitions]
   [LinkedIn Profile](https://www.linkedin.com/in/ryan-carrell-11409755/)
 
 ### Curriculum
  [From Rookie to Virtuoso: A Comprehensive Data Science Learning Path](https://github.com/ryrythedataguy/RyanCarrellPortfolio/wiki/From-Rookie-to-Virtuoso:-A-Comprehensive-Data-Science-Learning-Path)		
-
-### Case Studies	
- [Titanic](Local-test)	
 
 ### White Papers
  [Problem Formulation and Fairness] 
