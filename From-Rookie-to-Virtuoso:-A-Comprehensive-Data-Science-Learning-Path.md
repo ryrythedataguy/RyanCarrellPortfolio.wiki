@@ -5,6 +5,8 @@ This isn't your typical list of data science coursework. I have avoided writing 
 
 To benefit best from this guide, the learning path is to be completed **in sequential order**.
 
+**Note:** In each section of this curriculum, I recommend beginning with a review of the supplemental resources. These will provide a much more in-depth explanation of the fundamentals at hand. Once you feel that you have a good grasp on technical concepts, the Case Study will solidify the relevance of this specific topic within the context of a real-world data science problem.
+
 ***
 
 ### Programming Language Essentials for Data Exploration & Analysis
