@@ -75,7 +75,7 @@ Expected Outcome:
 
 Python is a high-level general-purpose programming language widely used across the Data Science domain.
 
-**Syntax**
+**Syntax:**
 
 * Comments are indicated with a # sign
 
@@ -85,4 +85,4 @@ Python is a high-level general-purpose programming language widely used across t
 
 * Indentation preceded by a colon indicates a code block, unlike other object-orientated programming languages (e.g. whitespace does not impact C++ code, but brackets indicate code blocks)
 
-* Paranthese are used to group statements (e.g. 7 + 8) and / or to contain the arguments provided to a function call (still required if no argument necessary)
+* Parentheses are used to group statements (e.g. 7 + 8) and / or to contain the arguments provided to a function call (still required if no argument necessary)
