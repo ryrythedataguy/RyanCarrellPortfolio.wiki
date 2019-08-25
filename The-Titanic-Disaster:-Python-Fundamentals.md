@@ -88,6 +88,10 @@ Python is a high-level general-purpose programming language widely used across t
 
 * Parentheses are used to group statements (e.g. 7 + 8) and / or to contain the arguments provided to a function call (still required if no argument necessary)
 
+**Example 1:** 
+
+In the following snippet of code, you can see these basic principles highlighted.
+
 ***
 
 ### Variables & Objects
