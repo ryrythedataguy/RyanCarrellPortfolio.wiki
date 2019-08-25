@@ -5,7 +5,9 @@
 
 ### Portfolio
   [Case Studies]
-  [Kaggle Competitions]
+
+  [Kaggle Competitions](https://github.com/ryrythedataguy/RyanCarrellPortfolio/wiki/Kaggle-Competitions)
+
   [LinkedIn Profile](https://www.linkedin.com/in/ryan-carrell-11409755/)
 
 ### Curriculum
