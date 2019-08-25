@@ -4,6 +4,8 @@
  [Glossary of Terms](https://github.com/ryrythedataguy/RyanCarrellPortfolio/wiki/Glossary-of-Terms)
 
 ### Portfolio
+  [Data Visualizations](https://github.com/ryrythedataguy/RyanCarrellPortfolio/wiki/Data-Visualizations)
+
   [Case Studies]
 
   [Kaggle Competitions](https://github.com/ryrythedataguy/RyanCarrellPortfolio/wiki/Kaggle-Competitions)
