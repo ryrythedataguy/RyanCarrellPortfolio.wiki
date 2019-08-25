@@ -97,3 +97,17 @@ In the following snippet of code, you can see these basic principles highlighted
 ### Variables & Objects
 
 ***
+
+**Key Highlights:**
+
+* Variables are **pointers** to objects, rather than **containers** of data
+
+* Variable types do not need to be declared; rather, it is sufficient to assign a variable with an equals siqn (e.g. x = 4)
+
+* **Objects** have types, rather than variables. For instance, the object 2.3315 is a **float**, and the object 'hello' is a **string**.
+
+* Every object has **attributes** and **methods**.
+
+  * **Attribute:**
+
+  * **Method:** 
