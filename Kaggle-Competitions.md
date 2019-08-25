@@ -7,4 +7,6 @@ This is a list of all completed Kaggle competitions.
 
 _A deep dive into beginner machine learning fundamentals (pun intended)_
 
+**Topics:** Binary Classification, Python Basics, R Basics
+
 [Kaggle Competition Spec & Resources](https://www.kaggle.com/c/titanic/data)
