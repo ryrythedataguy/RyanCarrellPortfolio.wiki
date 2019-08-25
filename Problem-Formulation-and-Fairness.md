@@ -1,0 +1,1 @@
+[Problem Formulation and Fairness: By Samir Passi and Solon Barocas](https://arxiv.org/ftp/arxiv/papers/1901/1901.02547.pdf)
