@@ -12,6 +12,9 @@
 ### Case Studies	
  [Titanic](Local-test)	
 
+### White Papers
+ [Problem Formulation and Fairness] 
+
 ### Additional Resources	
  [Analysis and diagnostics](Analysis-and-diagnostics)	
 
