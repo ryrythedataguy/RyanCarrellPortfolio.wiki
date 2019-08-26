@@ -10,10 +10,10 @@ This GIT Repo is intended to be a hybrid personal blog and professional portfoli
 
 Though I work long days, I am an avid reader and explorer. 
 
-Case Study Topics:
+**Topics:**
 
-* The Sinking of the Titanic (Python Code Syntax & Semantics)
+* **The Sinking of the Titanic** (Python Code Syntax & Semantics)
 
-* Crafting a Classic Pop Album (Multilinear Regression Modelling)
+* **Crafting a Classic Pop Album** (Multilinear Regression Modelling)
 
-* My 3-Month Stint As A Juror For A Murder Trial (Bayesian Inference)
+* **My 3-Month Stint As A Juror For A Murder Trial** (Bayesian Inference)
