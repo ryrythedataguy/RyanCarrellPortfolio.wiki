@@ -50,6 +50,9 @@ Because you don't remember jack sh*t from your Undergrad 8 AM North Campus lectu
 
 ***
 
+**50 Years of Data Science**
+* [50 Years of Data Science - By David Donoho](http://courses.csail.mit.edu/18.337/2015/docs/50YearsDataScience.pdf)
+
 **Jupyter Notebooks**
 
 **Spotfire**
