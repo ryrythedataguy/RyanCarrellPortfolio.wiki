@@ -16,5 +16,7 @@
 ### Case Studies		
  [The Titanic Disaster: Python Fundamentals](https://github.com/ryrythedataguy/RyanCarrellPortfolio/wiki/The-Titanic-Disaster:-Python-Fundamentals)
 
+[Climate Change: Using Pandas to Save Pandas](https://github.com/ryrythedataguy/RyanCarrellPortfolio/wiki/Climate-Change:-Using-Pandas-to-Save-Pandas)
+
 ### White Paper Analysis
  [Problem Formulation and Fairness](https://github.com/ryrythedataguy/RyanCarrellPortfolio/wiki/Problem-Formulation-and-Fairness)
